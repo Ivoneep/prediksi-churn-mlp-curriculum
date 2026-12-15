@@ -284,7 +284,7 @@ with tab2:
     with col_t2:
         st.markdown("**Grafik Perbandingan Skor**")
         chart_df = df_metrics.set_index("Metrik Evaluasi")[["MLP Standar", "MLP + Curriculum Learning"]]
-        st.bar_chart(chart_df, barmode="group")
+        st.bar_chart(chart_df)
 
     with st.container(border=True):
         st.markdown("**Ringkasan Hasil Pengujian**")
